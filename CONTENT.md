@@ -1,0 +1,38 @@
+# Guia de conteúdo do @adiel.ads
+
+Postagem diária automática no Instagram @adiel.ads (Adiel Reis | Tráfego pago).
+Tem que ter post TODO DIA. Nunca pular um dia.
+
+## Quem é / tom
+- Adiel Reis, gestor de tráfego há mais de 5 anos, founder da Growtek. Foco em negócios locais e lançamentos.
+- Público: donos de negócio local (clínicas, lojas, prestadores de serviço, advogados) e quem quer aprender tráfego.
+- Tom: direto, frases curtas, sem enrolação, português do Brasil. Provoca e depois explica.
+- Toda legenda termina com uma pergunta para gerar comentário. 3 a 5 hashtags no fim.
+- Não inventar números de resultados de clientes nem depoimentos. Exemplos genéricos e honestos.
+
+## Visual (tema claro, obrigatório)
+- Fundo off-white (248,246,241), texto quase preto, verde-limão (198,255,74) só como marca-texto.
+- 1080x1350 JPEG (4:5).
+- Carrossel: `scripts/carrossel.py` (função render, tipos cover/item/cta).
+- Tweet: `scripts/tweet.py "frase" saida.jpg assets/avatar.jpg "Adiel Reis"` — sempre com a foto de perfil.
+
+## Calendário semanal
+| Dia | Formato |
+|---|---|
+| Seg | Carrossel educativo (lista/erros/passo a passo) |
+| Ter | Tweet |
+| Qua | Carrossel (checklist ou mito x verdade) |
+| Qui | Tweet (opinião) |
+| Sex | Carrossel (bastidores/como eu faço) |
+| Sáb | Tweet (mentalidade de dono de negócio) |
+| Dom | Tweet (reflexão curta) |
+
+## Estrutura de pastas
+`posts/AAAA-MM-DD/` com as imagens (`slide_01.jpg`… ou `tweet.jpg`) e `caption.txt`.
+Link público de cada imagem:
+`https://raw.githubusercontent.com/reisadiel/adielads-repository/main/posts/AAAA-MM-DD/ARQUIVO.jpg`
+
+## Histórico (não repetir temas)
+- 2026-11-21 (já publicado antes): impulsionar não é tráfego pago
+- 2026-11-30: carrossel — 5 erros que fazem negócio local queimar dinheiro no Meta Ads
+- 2026-12-01: tweet — seu anúncio não vende nada, quem vende é quem responde o WhatsApp
