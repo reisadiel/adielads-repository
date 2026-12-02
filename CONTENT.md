@@ -36,4 +36,4 @@ Link público de cada imagem:
 - 2026-11-21 (já publicado antes): impulsionar não é tráfego pago
 - 2026-11-30: carrossel — 5 erros que fazem negócio local queimar dinheiro no Meta Ads
 - 2026-12-01: tweet — seu anúncio não vende nada, quem vende é quem responde o WhatsApp
-- 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local
+- 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local (pronto, NÃO publicado: já havia um Reel publicado no dia)
