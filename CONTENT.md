@@ -25,7 +25,12 @@ Tem que ter post TODO DIA. Nunca pular um dia. Pode haver mais de um post no mes
 | Qui | Tweet (opinião) |
 | Sex | Carrossel (bastidores/como eu faço) |
 | Sáb | Tweet (mentalidade de dono de negócio) |
-| Dom | Tweet (reflexão curta) |
+| Dom | Tweet motivacional (fé em Deus, família, propósito) |
+
+## Posts motivacionais
+- Adiel crê em Deus e valoriza a família. Pelo menos 1 post motivacional por semana (domingo), mas não a maioria dos posts.
+- Formato tweet, frase original (nada de citação copiada), tom sincero e simples, ligando fé, família e a rotina de quem empreende.
+- Legenda termina com pergunta; hashtags podem incluir #fe #familia #proposito #empreendedorismo.
 
 ## Estrutura de pastas
 `posts/AAAA-MM-DD/` com as imagens (`slide_01.jpg`… ou `tweet.jpg`) e `caption.txt`.
@@ -38,3 +43,4 @@ Link público de cada imagem:
 - 2026-12-01: tweet — seu anúncio não vende nada, quem vende é quem responde o WhatsApp
 - 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local (publicado em 2026-12-03)
 - 2026-12-03: tweet — anúncio não salva perfil abandonado: arrume a vitrine antes de investir
+- 2026-12-03 (extra): tweet motivacional — trabalho pela minha família e sigo confiando em Deus
