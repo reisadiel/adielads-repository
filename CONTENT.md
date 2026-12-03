@@ -1,7 +1,7 @@
 # Guia de conteúdo do @adiel.ads
 
 Postagem diária automática no Instagram @adiel.ads (Adiel Reis | Tráfego pago).
-Tem que ter post TODO DIA. Nunca pular um dia.
+Tem que ter post TODO DIA. Nunca pular um dia. Pode haver mais de um post no mesmo dia (Reels ou posts manuais do Adiel não impedem o post diário).
 
 ## Quem é / tom
 - Adiel Reis, gestor de tráfego há mais de 5 anos, founder da Growtek. Foco em negócios locais e lançamentos.
@@ -36,4 +36,4 @@ Link público de cada imagem:
 - 2026-11-21 (já publicado antes): impulsionar não é tráfego pago
 - 2026-11-30: carrossel — 5 erros que fazem negócio local queimar dinheiro no Meta Ads
 - 2026-12-01: tweet — seu anúncio não vende nada, quem vende é quem responde o WhatsApp
-- 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local (pronto, NÃO publicado: já havia um Reel publicado no dia)
+- 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local (publicado em 2026-12-03)
