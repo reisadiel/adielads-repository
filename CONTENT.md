@@ -44,3 +44,4 @@ Link público de cada imagem:
 - 2026-12-02: carrossel — mito x verdade: 5 mitos de tráfego pago que travam negócio local (publicado em 2026-12-03)
 - 2026-12-03: tweet — anúncio não salva perfil abandonado: arrume a vitrine antes de investir
 - 2026-12-03 (extra): tweet motivacional — trabalho pela minha família e sigo confiando em Deus
+- 2026-12-04: carrossel bastidores — o que eu faço antes de ligar a 1ª campanha de um negócio local (5 passos)
