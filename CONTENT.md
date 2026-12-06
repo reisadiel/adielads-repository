@@ -46,3 +46,4 @@ Link público de cada imagem:
 - 2026-12-03 (extra): tweet motivacional — trabalho pela minha família e sigo confiando em Deus
 - 2026-12-04: carrossel bastidores — o que eu faço antes de ligar a 1ª campanha de um negócio local (5 passos)
 - 2026-12-05: tweet mentalidade — quem desliga o anúncio no 3º dia não testou, só pagou pra desistir
+- 2026-12-06: tweet motivacional — negócio crescendo sem paz em casa não é crescer: Deus primeiro, família perto, trabalho no lugar dele
