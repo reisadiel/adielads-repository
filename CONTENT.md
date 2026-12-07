@@ -47,3 +47,4 @@ Link público de cada imagem:
 - 2026-12-04: carrossel bastidores — o que eu faço antes de ligar a 1ª campanha de um negócio local (5 passos)
 - 2026-12-05: tweet mentalidade — quem desliga o anúncio no 3º dia não testou, só pagou pra desistir
 - 2026-12-06: tweet motivacional — negócio crescendo sem paz em casa não é crescer: Deus primeiro, família perto, trabalho no lugar dele
+- 2026-12-07: carrossel — 5 coisas que todo anúncio de negócio local precisa ter (criativo)
