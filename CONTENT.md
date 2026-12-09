@@ -49,3 +49,4 @@ Link público de cada imagem:
 - 2026-12-06: tweet motivacional — negócio crescendo sem paz em casa não é crescer: Deus primeiro, família perto, trabalho no lugar dele
 - 2026-12-07: carrossel — 5 coisas que todo anúncio de negócio local precisa ter (criativo)
 - 2026-12-08: tweet — se você não sabe quanto custa trazer um cliente, não está investindo, está apostando
+- 2026-12-09: carrossel checklist — 5 pontos para conferir antes de aumentar a verba do anúncio
