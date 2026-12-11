@@ -51,3 +51,4 @@ Link público de cada imagem:
 - 2026-12-08: tweet — se você não sabe quanto custa trazer um cliente, não está investindo, está apostando
 - 2026-12-09: carrossel checklist — 5 pontos para conferir antes de aumentar a verba do anúncio
 - 2026-12-10: tweet opinião — negócio local não precisa de mais seguidor, precisa de gente chamando no WhatsApp (seguidor não paga boleto)
+- 2026-12-11: carrossel bastidores — como eu analiso uma campanha toda semana (5 passos em ordem)
