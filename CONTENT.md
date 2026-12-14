@@ -54,3 +54,4 @@ Link público de cada imagem:
 - 2026-12-11: carrossel bastidores — como eu analiso uma campanha toda semana (5 passos em ordem)
 - 2026-12-12: tweet mentalidade — quem só liga o anúncio quando o movimento cai vive apagando incêndio (anunciar com constância)
 - 2026-12-13: tweet motivacional — tem fase de plantar sem ver brotar: sua parte é a semente, o tempo da colheita é de Deus
+- 2026-12-14: carrossel educativo — 5 erros de público (segmentação) que queimam a verba do negócio local
