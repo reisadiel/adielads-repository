@@ -56,3 +56,4 @@ Link público de cada imagem:
 - 2026-12-13: tweet motivacional — tem fase de plantar sem ver brotar: sua parte é a semente, o tempo da colheita é de Deus
 - 2026-12-14: carrossel educativo — 5 erros de público (segmentação) que queimam a verba do negócio local
 - 2026-12-15: tweet — anúncio não conserta oferta fraca ("faça um orçamento sem compromisso" não é motivo pra ninguém te escolher)
+- 2026-12-16: carrossel checklist — perfil da empresa no Google pronto pra receber cliente (5 pontos antes de anunciar)
