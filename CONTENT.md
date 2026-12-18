@@ -58,3 +58,4 @@ Link público de cada imagem:
 - 2026-12-15: tweet — anúncio não conserta oferta fraca ("faça um orçamento sem compromisso" não é motivo pra ninguém te escolher)
 - 2026-12-16: carrossel checklist — perfil da empresa no Google pronto pra receber cliente (5 pontos antes de anunciar)
 - 2026-12-17: tweet opinião — criativo bonito não vende, criativo claro vende (teste dos 2 segundos: o que, pra quem, por que agora)
+- 2026-12-18: carrossel bastidores — como eu monto a campanha de um negócio local (5 passos, simples de propósito)
