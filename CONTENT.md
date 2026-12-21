@@ -61,3 +61,4 @@ Link público de cada imagem:
 - 2026-12-18: carrossel bastidores — como eu monto a campanha de um negócio local (5 passos, simples de propósito)
 - 2026-12-19: tweet mentalidade — cliente que pediu orçamento e sumiu não disse não, só não foi lembrado (follow-up)
 - 2026-12-20: tweet motivacional — antes de contar quanto faturou, conta quem esteve do seu lado (lucro no caixa, bênção na mesa de casa)
+- 2026-12-21: carrossel educativo — 5 coisas pra arrumar no tráfego antes de janeiro (planejamento de fim de ano)
